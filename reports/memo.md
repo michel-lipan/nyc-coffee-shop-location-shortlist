@@ -11,7 +11,7 @@
 
 <!-- memo body starts -->
 ## Bottom line
-Thirteen of NYC's 177 ZIP-code areas (NYC Health Department) offer attractive market conditions to open a new coffee shop: fewer coffee shops and more customer reviews than the typical ranked ZIP. The top five balance demand and competition best.
+**Thirteen** of NYC's 177 ZIP-code areas (NYC Health Department) offer attractive market conditions to open a new coffee shop: fewer coffee shops and more customer reviews than the typical ranked ZIP. The top five balance demand and competition best.
 
 | Rank | ZIP | Neighbourhood | Borough | Coffee shops | Median Google reviews per shop |
 |---|---|---|---|---|---|

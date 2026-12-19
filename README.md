@@ -6,7 +6,9 @@ A location screen of New York City's ZIP codes for a new coffee shop, built on N
 
 ### Deliverables
 
-**[Interactive dashboard: Tableau Public](https://public.tableau.com/app/profile/michel.lipan/viz/NYCCoffeeShopLocationShortlist/CoffeeShopNYC)** · **[HTML version (faster to load): GitHub Pages](https://michel-lipan.github.io/nyc-coffee-shop-location-shortlist/)** · **[Recommendations: Client Memo](reports/memo.md)** · **[Analysis: Jupyter Notebook](notebooks/nyc_coffee_shop_analysis.ipynb)**
+- **[Interactive dashboard: Tableau Public](https://public.tableau.com/app/profile/michel.lipan/viz/NYCCoffeeShopLocationShortlist/CoffeeShopNYC)** · **[HTML version (faster to load): GitHub Pages](https://michel-lipan.github.io/nyc-coffee-shop-location-shortlist/)**
+- **[Recommendations: Client Memo](reports/memo.md)**
+- **[Analysis: Jupyter Notebook](notebooks/nyc_coffee_shop_analysis.ipynb)** (also [on nbviewer](https://nbviewer.org/github/michel-lipan/nyc-coffee-shop-location-shortlist/blob/main/notebooks/nyc_coffee_shop_analysis.ipynb), where its contents links work)
 
 *The HTML version leaves out each shop’s Google rating and review count (Google Places data, not mine to redistribute); every ZIP, borough and city figure matches the dashboard.*
 
