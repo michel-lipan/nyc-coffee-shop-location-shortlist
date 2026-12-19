@@ -1,0 +1,10 @@
+{
+  "pulled_at": "2026-06-04T15:10:32.430224",
+  "start_date": "2025-02-20",
+  "row_count": 37463,
+  "col_count": 7,
+  "source": "Google Places API via DLAI business_info endpoint",
+  "endpoint": "https://2eraiuh.dlai.link/api/business_info",
+  "records_requested": 38000,
+  "note": "Data collected via 38 paginated requests of 1000 rows each"
+}

@@ -1,0 +1,10 @@
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.env
+*.env
+# files the notebook writes or reads that stay out of the repo
+data/raw/*.csv
+data/processed/restaurants.csv
+data/processed/coffee_shops.csv
+data/processed/*.db
